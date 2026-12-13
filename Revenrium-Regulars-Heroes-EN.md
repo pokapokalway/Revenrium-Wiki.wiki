@@ -1,8 +1,8 @@
 > 🌐 **Language:** [Русский](Revenrium-Regulars-Heroes-RU) | **English** · [All Items & Recipes →](Revenrium-Regulars-Items-EN) · [← Home](Home)
 
-# Revenrium: The Regular Guys — Heroes & Abilities (`revenrium_regulars` `1.0.0`)
+# Revenrium: The Regular Guys — Heroes & Abilities (`revenrium_regulars` `1.1.0`)
 
-The largest Revenrium addon with **9 playable hero power trees**: Hulk, Iron Man (Marks 1–7), Spider-Man + Web-Shooters, Ant-Man, Wasp, Black Panther, Black Widow, and Hawkeye. For all 153 items and exact recipes (standard + HBM), see **[Items & Recipes](Revenrium-Regulars-Items-EN)**.
+The largest Revenrium addon with **9 playable hero power trees**: Hulk, Iron Man (Marks 1–7), Spider-Man + Web-Shooters + Organic Webbing (`1.1.0`), Ant-Man, Wasp, Black Panther, Black Widow, and Hawkeye. For all 154 items and exact recipes (standard + HBM), see **[Items & Recipes](Revenrium-Regulars-Items-EN)**.
 
 ---
 
@@ -39,6 +39,16 @@ The largest Revenrium addon with **9 playable hero power trees**: Hulk, Iron Man
 - **Web-Shooters (Curios `hands`, `K` cartridges, hold `Left Alt` 2s for 8-mode Web Wheel):**
   - *8 Web Modes (`web_shot` lv 1–4):* Normal (3 hits wrap), Ricochet (4 targets), Electric (stun + chain, `2×` wet), Spray (5 fan), Heavy (1-hit wall pin), Concussive Blast, Web Bomb, Suspension Matrix.
   - *Other Abilities (13 total):* `Web Swing` (`50m`), `Web Strike` (`3s`), `Web Throw` (`8s`), `Web Grabber` (`14s`), `Point Zip` (`1s`), `Swing Mastery` (2 lvls), `Point Launch` (`3s`), `Web Wings`, `Impact Web` (`5s`), `Trip Mine` (`6s`), `Web Hang`, `Stealth Takedown` (`8s`), **Ultimate `Web Blossom`** (`25 XP`, **120s CD**, 360° web storm).
+- **Second Evolution — Organic Webbing (New in `1.1.0`, "Second Bite" Ritual):**
+  - **Prerequisites:** **every ability** in both the `spider_man` (14) and `web_shooters` (14) trees must be upgraded to max level, and `web_shooters` must be **unequipped** from Curios `hands`.
+  - **Preparation:** craft **`Second Bite Mutagen`** (`spider_mutagen`: 2× `cobweb`, 2× `gamma_crystal`, `fermented_spider_eye`, `radioactive_spider_venom`, `honey_bottle`, 2× `phantom_membrane`) → combine with an empty `revenrium_core:syringe` → inject.
+  - **3-Phase Ritual (~42s + Brood Combat):**
+    1. *Phase I — Mutagen Shock (`0–12s`):* Nausea, Hunger II, spawns Wave 1 (2 Cave Spiders + 1 Radioactive Spider).
+    2. *Phase II — Brood Trial (`12–30s` + clear):* Spawns Wave 2 (+1 Cave + 1 Radioactive = 5 total), Weakness I & Spider-Sense pulses. Equipping Web-Shooters or dying aborts the ritual; all 5 spiders must be defeated.
+    3. *Phase III — Cocoon Shatter:* Living silk surges in your wrists — **leap into the air** to burst out in a `12m` shockwave (knockback + webbing foes), full heal, and permanent **Organic Webbing** unlock.
+  - **Switching `Organic ↔ Gadgets`:** press **`V`** or click the **center core** of the `Left Alt` wheel *(removing Web-Shooters seamlessly switches to Organic without revoking the web chapter)*.
+  - **Organic Mode Abilities (no Web-Shooters/cartridges needed, spends `Bio-Web` `0–100%`, regens `10/s`, or `20/s` when food `>= 14`):** `Web Swing`, standard `Web Shot` (`0.4s` CD), `Point Zip`, `Point Launch`, `Web Strike`, `Web Throw`, `Web Hang`, `Stealth Takedown`, and **Organic `Web Wings` Flight** (hold **`Space`** midair for silk-wing lift & forward propulsion at `1` Bio-Web / `4 ticks`).
+  - **Gadget Mode Only (requires worn `web_shooters` + `WebFluid`):** all 7 specialized wheel modes (`Ricochet`, `Electric`, `Spray`, `Heavy`, `Concussive`, `Bomb`, `Suspension`), `Impact Web`, `Trip Mine`, `Web Grabber`, and Ultimate `Web Blossom`. *(Admin command: `/revenrium spiderman organic grant|revoke|toggle|ritual`.)*
 
 ---
 

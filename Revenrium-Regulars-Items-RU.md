@@ -1,8 +1,8 @@
 > 🌐 **Language:** **Русский** | [English](Revenrium-Regulars-Items-EN) · [← Герои и способности](Revenrium-Regulars-Heroes-RU) · [← Главная](Home)
 
-# Revenrium: The Regular Guys — Все предметы и крафты (`revenrium_regulars` `1.0.0`)
+# Revenrium: The Regular Guys — Все предметы и крафты (`revenrium_regulars` `1.1.0`)
 
-Полный справочник всех **153 предметов и блоков** мода с иконками из хотбара, точными рецептами (обычными и при установленном **HBM's NTM**) и способами получения.
+Полный справочник всех **154 предметов и блоков** мода с иконками из хотбара, точными рецептами (обычными и при установленном **HBM's NTM**) и способами получения.
 
 > ⚡ **Питание машин (`Синтезатор`, `Сборщик костюмов`, `Зарядная станция`):** принимают **FE** по кабелям, **HE** из HBM (`5 HE = 1 FE`) или сжигают уголь/топливо (`50 FE/t`; 1 уголь = `80 000 FE`).
 
@@ -89,6 +89,7 @@
 | Иконка | Название / ID | Рецепт / Получение |
 | :---: | :--- | :--- |
 | <img src="images/icons/revenrium_regulars/radioactive_spider_spawn_egg.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/radioactive_spider_venom.png" width="28" height="28"> | **Радиоактивный паук и Яд** (`radioactive_spider_spawn_egg`, `radioactive_spider_venom`) | ПКМ `gamma_crystal` по Пещерному пауку → дроп `radioactive_spider_venom` → в `revenrium_core:syringe`. |
+| <img src="images/icons/revenrium_regulars/spider_mutagen.png" width="28" height="28"> | **Био-мутаген «Второй укус»** (`spider_mutagen`) | Верстак `3×3`: `[Паутина / Гамма-кристалл / Паутина \| Марин. паучий глаз / Яд радиоактивного паука / Бутылочка мёда \| Мембрана фантома / Гамма-кристалл / Мембрана фантома]`, затем в `revenrium_core:syringe`. Запускает 3-фазный ритуал Органической паутины при полной прокачке Паука без веб-шутеров. |
 | <img src="images/icons/revenrium_regulars/web_fluid_cartridge.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/web_shooters.png" width="28" height="28"> | **Картридж (`100` жидк.) и Веб-шутеры** (`web_fluid_cartridge`, `web_shooters`) | Картридж: `бутылка + 3× нить + слизь`. Шутеры (Curios `hands`): `[IRI / SCS / I I]`. |
 | <img src="images/icons/revenrium_regulars/spider_man_mask.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/spider_man_chestplate.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/spider_man_leggings.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/spider_man_boots.png" width="28" height="28"> | **Костюм Человека-паука (4 части)** (`spider_man_*`) | Неразрушимый (`0` брони; маска — Ноч. зрение, фулл-сет — Скорость I + Прыгучесть I). Из красной/синей/чёрной ткани, тонир. стекла, картриджей и мембран. |
 | <img src="images/icons/revenrium_regulars/the_orb.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/empty_orb.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/orb_capsule.png" width="28" height="28"> | **Сфера, Пустая сфера и Капсула** (`the_orb`, `empty_orb`, `orb_capsule`) | В **Храме Морага** (Энд, `7500–10000` блоков от `0,0`, из 7 неразрушимых блоков `temple_*`). `Shift+ПКМ` открывает Сферу и достаёт **Камень Силы**; пустой Сферой можно запечатать его обратно. |

@@ -1,8 +1,8 @@
 > 🌐 **Language:** [Русский](Revenrium-Regulars-Items-RU) | **English** · [← Heroes & Abilities](Revenrium-Regulars-Heroes-EN) · [← Home](Home)
 
-# Revenrium: The Regular Guys — All Items & Recipes (`revenrium_regulars` `1.0.0`)
+# Revenrium: The Regular Guys — All Items & Recipes (`revenrium_regulars` `1.1.0`)
 
-Complete catalog of all **153 items and blocks** with hotbar icons, exact recipes (both standard No-HBM and **HBM's NTM**), and acquisition methods.
+Complete catalog of all **154 items and blocks** with hotbar icons, exact recipes (both standard No-HBM and **HBM's NTM**), and acquisition methods.
 
 > ⚡ **Machine Power (`Synthesizer`, `Suit Assembler`, `Reactor Charger`):** accepts **FE** via cables, **HE** via HBM (`5 HE = 1 FE`), or burns furnace fuel (`50 FE/t`; 1 coal = `80,000 FE`).
 
@@ -89,6 +89,7 @@ Complete catalog of all **153 items and blocks** with hotbar icons, exact recipe
 | Icon | Name / ID | Recipe / Acquisition |
 | :---: | :--- | :--- |
 | <img src="images/icons/revenrium_regulars/radioactive_spider_spawn_egg.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/radioactive_spider_venom.png" width="28" height="28"> | **Radioactive Spider & Venom** (`radioactive_spider_spawn_egg`, `radioactive_spider_venom`) | RMB `gamma_crystal` on Cave Spider → drops `radioactive_spider_venom` → load into `revenrium_core:syringe`. |
+| <img src="images/icons/revenrium_regulars/spider_mutagen.png" width="28" height="28"> | **Second Bite Mutagen** (`spider_mutagen`) | `3×3`: `[Cobweb / Gamma Crystal / Cobweb \| Fermented Spider Eye / Radioactive Spider Venom / Honey Bottle \| Phantom Membrane / Gamma Crystal / Phantom Membrane]`, then load into `revenrium_core:syringe`. Starts the 3-phase Organic Webbing ritual after full Spider-Man & Web-Shooters mastery (with shooters unequipped). |
 | <img src="images/icons/revenrium_regulars/web_fluid_cartridge.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/web_shooters.png" width="28" height="28"> | **Web Cartridge (`100` fluid) & Web-Shooters** (`web_fluid_cartridge`, `web_shooters`) | Cartridge: `Glass Bottle + 3× String + Slime Ball`. Web-Shooters (Curios `hands`): `[IRI / SCS / I I]`. |
 | <img src="images/icons/revenrium_regulars/spider_man_mask.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/spider_man_chestplate.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/spider_man_leggings.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/spider_man_boots.png" width="28" height="28"> | **Spider-Man Suit (4 pcs)** (`spider_man_*`) | Unbreakable (`0` armor; mask Night Vision, full set Speed I + Jump Boost I). Red/Blue/Black fabrics, Tinted Glass, Cartridges, Phantom Membranes. |
 | <img src="images/icons/revenrium_regulars/the_orb.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/empty_orb.png" width="28" height="28"> <img src="images/icons/revenrium_regulars/orb_capsule.png" width="28" height="28"> | **The Orb, Empty Orb & Orb Capsule** (`the_orb`, `empty_orb`, `orb_capsule`) | Inside **Morag Temple** (The End, `7500–10000` blocks from `0,0`, built from 7 unbreakable `temple_*` blocks). `Shift+RMB` twists open The Orb to drop the **Power Stone**; `empty_orb` seals it back. |

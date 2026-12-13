@@ -11,7 +11,7 @@
 | Мод | Mod ID | Версия | Обязательные зависимости | Опциональные интеграции |
 | :--- | :--- | :---: | :--- | :--- |
 | **Revenrium Core** | `revenrium_core` | `2.0.2` | Minecraft `1.21.1`, NeoForge `21.1.256+` | — |
-| **Revenrium: The Regular Guys** | `revenrium_regulars` | `1.0.0` | `revenrium_core >= 2.0.2`, **Curios API** `>= 9.5.1+1.21.1`, **Pehkui** `>= 3.8.0` | **HBM's NTM** (`hbm`, техно-рецепты и HE-энергия), **NuclearCraft** (`nuclearcraft`), **JEI**, **Jade** |
+| **Revenrium: The Regular Guys** | `revenrium_regulars` | `1.1.0` | `revenrium_core >= 2.0.2`, **Curios API** `>= 9.5.1+1.21.1`, **Pehkui** `>= 3.8.0` | **HBM's NTM** (`hbm`, техно-рецепты и HE-энергия), **NuclearCraft** (`nuclearcraft`), **JEI**, **Jade** |
 | **Revenrium: Scandinavia** | `revenrium_scandinavia` | `1.0.0` | `revenrium_core >= 2.0.2` *(обязательно `2.0.2+` из-за API звука ветра)* | **JEI**, **Jade** |
 
 ---
@@ -37,6 +37,7 @@
 | **`H`** | `revenrium_core` | Настройки внешнего вида HUD (позиции, масштаб, прозрачность полосок и панели способностей) |
 | *не назначена* | `revenrium_core` | Тихая блокировка активации способностей |
 | **`K`** | `revenrium_regulars` | Картриджи Веб-шутеров |
+| **`V`** | `revenrium_regulars` | Человек-паук: переключение **Органика ↔ Гаджеты** *(после ритуала «Второй укус»)* |
 | **`Left Alt` (2 с)** | `revenrium_regulars` | Колесо режимов паутины (Веб-шутеры) |
 | **`G` / `B`** | `revenrium_regulars` | Соколиный Глаз: Колесо стрел / Следующая стрела |
 
@@ -45,5 +46,5 @@
 ## Сводка административных команд
 
 - **Ядро (`revenrium_core`)**: `/revenrium addpower`, `/revenrium removepower`, `/revenrium ability unlock|lock`, `/cd reset`, `/revenrium time global|stop|resume|zone|entity|immune|info`
-- **The Regular Guys (`revenrium_regulars`)**: `/revenrium spiderman unique|web`, `/ironman hydrogen|reactor`, `/blackpanther kinetic`
+- **The Regular Guys (`revenrium_regulars`)**: `/revenrium spiderman unique|web|organic <grant|revoke|toggle|ritual>`, `/ironman hydrogen|reactor`, `/blackpanther kinetic`
 - **Scandinavia (`revenrium_scandinavia`)**: `/mjolnir [axe]`, `/thorquest`, `/lokiquest`, `/nidavellir`
